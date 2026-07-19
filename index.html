@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Shopping Cart</title>
+<style>
+body{
+font-family:Arial;
+text-align:center;
+background:#f2f2f2;
+}
+.product{
+background:white;
+width:250px;
+margin:20px auto;
+padding:15px;
+border-radius:10px;
+}
+button{
+padding:10px;
+background:green;
+color:white;
+border:none;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🛒 My Shopping Store</h1>
+
+<h2 id="cart">Cart Items: 0</h2>
+<h2 id="total">Total Price: ₹0</h2>
+
+<div class="product">
+<img src="headphone.jpg" width="120">
+<h3>Headphones</h3>
+<p>₹999</p>
+<button onclick="addCart(999)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="shoes.jpg" width="120">
+<h3>Shoes</h3>
+<p>₹1999</p>
+<button onclick="addCart(1999)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="smartphone.jpg" width="120">
+<h2>Smartphone</h2>
+<p>₹12999</p>
+<button onclick="addCart(12999)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="laptop.jpg" width="120">
+    <h2>Laptop</h2>
+    <p>₹45999</p>
+    <button onclick="addCart(45999)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="bluetooth.jpg" width="120">
+    <h2>Bluetooth Speaker</h2>
+    <p>₹2499</p>
+    <button onclick="addCart(2499)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="backpack.jpg" width="120">
+    <h2>Bag</h2>
+    <p>₹999</p>
+    <button onclick="addCart(999)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="tshirt.jpg" width="120">
+    <h2>T-Shirt</h2>
+    <p>₹699</p>
+    <button onclick="addCart(699)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="jeans.jpg" width="120">
+    <h2>Jeans</h2>
+    <p>₹1499</p>
+    <button onclick="addCart(1499)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="sportshoes.jpg" width="120">
+    <h2>Sports Shoes</h2>
+    <p>₹2999</p>
+    <button onclick="addCart(2999)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="watch.jpg" width="120">
+    <h2>Smart Watch</h2>
+    <p>₹3499</p>
+    <button onclick="addCart(3499)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="powerbank.jpg" width="120">
+    <h2>Power Bank</h2>
+    <p>₹1299</p>
+    <button onclick="addCart(1299)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="mouse.jpg" width="120">
+    <h2>Wireless Mouse</h2>
+    <p>₹799</p>
+    <button onclick="addCart(799)">Add to Cart</button>
+</div>
+
+<button onclick="clearCart()">Clear Cart</button>
+
+<script>
+let cart = 0;
+let total = 0;
+
+function addCart(price){
+cart++;
+total = total + price;
+
+document.getElementById("cart").innerHTML =
+"Cart Items: " + cart;
+
+document.getElementById("total").innerHTML =
+"Total Price: ₹" + total;
+}
+
+function clearCart(){
+cart = 0;
+total = 0;
+
+document.getElementById("cart").innerHTML =
+"Cart Items: 0";
+
+document.getElementById("total").innerHTML =
+"Total Price: ₹0";
+}
+</script>
+
+</body>
+</html>
